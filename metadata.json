@@ -1,0 +1,6 @@
+{
+  "name": "AZoice Studio",
+  "description": "Platform SaaS AI Text-to-Speech dan Voice Persona berbahasa Indonesia bertenaga Google Gemini TTS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
